@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"],
+      "@/common/*": ["src/common/*"],
+      "@/auth/*": ["src/auth/*"],
+      "@/users/*": ["src/users/*"],
+      "@/credit/*": ["src/credit/*"],
+      "@/disputes/*": ["src/disputes/*"],
+      "@/ai/*": ["src/ai/*"],
+      "@/websocket/*": ["src/websocket/*"]
+    }
+  }
+} 
