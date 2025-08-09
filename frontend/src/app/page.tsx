@@ -11,6 +11,7 @@ export default function HomePage() {
   useEffect(() => {
     if (!loading) {
       if (user) {
+        console.log({user})
         router.push('/dashboard');
       } else {
         router.push('/login');
